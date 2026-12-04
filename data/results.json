@@ -1,11 +1,11 @@
 {
-  "last_updated": "2026-12-02T21:56:25Z",
+  "last_updated": "2026-12-04T01:23:53Z",
   "summary": {
     "total": 1,
-    "healthy": 1,
-    "warning": 0,
+    "healthy": 0,
+    "warning": 1,
     "critical": 0,
-    "ssl_expiring": 0,
+    "ssl_expiring": 1,
     "domain_expiring": 0
   },
   "settings": {
@@ -24,10 +24,10 @@
       "notes": "",
       "notify_emails": [],
       "custom_domain_expiry": "",
-      "checked_at": "2026-12-02 21:56:22 UTC",
+      "checked_at": "2026-12-04 01:23:52 UTC",
       "ssl_checked": true,
-      "ssl_status": "ok",
-      "ssl_days_left": 31,
+      "ssl_status": "warning",
+      "ssl_days_left": 30,
       "ssl_valid_from": "2026-10-05 07:38 UTC",
       "ssl_valid_to": "2027-01-03 07:38 UTC",
       "ssl_issuer": "Let's Encrypt - YR2",
@@ -41,12 +41,12 @@
       "ssl_ip": "115.75.0.246",
       "ssl_trusted": true,
       "ssl_trust_warning": null,
-      "ssl_latency_ms": 2391,
+      "ssl_latency_ms": 894,
       "ssl_error": null,
       "domain_checked": true,
       "domain_root": "vtimgroup.vn",
       "domain_status": "ok",
-      "domain_days_left": 225,
+      "domain_days_left": 223,
       "domain_expiry_date": "2027-07-16",
       "domain_creation_date": "2024-07-16",
       "domain_registrar": "tên miền",
@@ -57,7 +57,7 @@
       ],
       "domain_source": "VNNIC (vnnic.vn/whois-information)",
       "domain_error": null,
-      "overall_status": "ok"
+      "overall_status": "warning"
     }
   ]
 }
