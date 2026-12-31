@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T07:03:27Z",
+  "last_updated": "2026-12-31T07:07:39Z",
   "summary": {
     "total": 1,
     "healthy": 0,
@@ -24,7 +24,7 @@
       "notes": "",
       "notify_emails": [],
       "custom_domain_expiry": "",
-      "checked_at": "2026-12-30 07:03:25 UTC",
+      "checked_at": "2026-12-31 07:07:37 UTC",
       "ssl_checked": true,
       "ssl_status": "error",
       "ssl_days_left": null,
@@ -44,7 +44,7 @@
       "domain_checked": true,
       "domain_root": "vtimgroup.vn",
       "domain_status": "ok",
-      "domain_days_left": 197,
+      "domain_days_left": 196,
       "domain_expiry_date": "2027-07-16",
       "domain_creation_date": "2024-07-16",
       "domain_registrar": "tên miền",
